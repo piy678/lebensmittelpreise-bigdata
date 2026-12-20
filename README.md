@@ -1,4 +1,4 @@
-# lebensmittelpreise-bigdata
+# Lebensmittelpreise Analyse-BigData
 Analyse von Lebensmittelpreisen in österreichischen Supermärkten
 
 Dieses Projekt untersucht Preisentwicklungen und Unterschiede von Produkten in verschiedenen Supermarktketten (z. B. Billa, Spar) mithilfe moderner Big Data Infrastruktur.
@@ -66,4 +66,4 @@ Python, Pandas, MongoDB, MapReduce, Docker, GitHub
    - Visualisierungen (Balkendiagramme etc.)  
    - Dokumentation im Jupyter Notebook  
    - Präsentation mit zentralen Ergebnissen
-# lebensmittelpreise-bigdata
+
